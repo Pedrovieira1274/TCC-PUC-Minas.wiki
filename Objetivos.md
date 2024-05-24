@@ -1,1 +1,0 @@
-Este trabalho tem como objetivo apresentar uma análise dos recentes comunicados de acidentes de trabalho para a tomada de decisões estratégicas a fim de minimizar futuras repetições.
