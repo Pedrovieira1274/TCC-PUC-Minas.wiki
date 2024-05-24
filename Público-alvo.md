@@ -1,0 +1,1 @@
+Este trabalho destina-se a despertar percepções para todos que se interessam por ações de prevenção sobre Saúde e Segurança do Trabalho (SST), mas principalmente para estudantes e profissionais de Serviço Especializado de Segurança e Medicina do Trabalho (SESMT) que possuem habitualidade para abordagem deste tema.
